@@ -1,0 +1,51 @@
+name,group,size,req_equipment,duration,teacher,allowed_days,allowed_slots
+Prak Fisika Dasar IF23-A #01,IF23-A,24,oscilloscope,1,Pak Andi,Mon;Tue;Wed,1;4;5
+Prak Algoritma IF23-D #02,IF23-D,22,pc,1,Dr. Sari,Fri;Mon;Thu;Tue;Wed,2;3;4
+Prak Basis Data IF23-D #03,IF23-D,26,pc;sql,1,Pak Deni,Mon;Thu;Tue,1;2;3;5;6
+Prak Multimedia CH23-A #04,CH23-A,18,pc;adobe,1,Dr. Laila,Fri;Mon;Thu;Tue;Wed,2;3;6
+Prak Pemrograman IF23-B #05,IF23-B,28,pc,1,Dr. Laila,Fri;Thu;Tue;Wed,1;3;5;6
+Prak Fisika Dasar IF23-D #06,IF23-D,20,oscilloscope,1,Bu Maya,Fri;Thu;Tue;Wed,1;2;3
+Prak Data Mining IF23-B #07,IF23-B,22,pc;python,2,Pak Budi,Fri;Thu;Wed,1;2;3;4;5;6
+Prak Kimia Dasar SI23-B #08,SI23-B,22,labkit,2,Bu Rina,Fri;Mon;Thu;Tue;Wed,1;2;4;6
+Prak Data Mining SI23-A #09,SI23-A,16,pc;python,2,Pak Deni,Fri;Mon;Thu;Tue;Wed,1;2;4;5;6
+Prak Multimedia IF23-B #10,IF23-B,24,pc;adobe,1,Pak Andi,Fri;Tue;Wed,3;4;5
+Prak Algoritma SI23-B #11,SI23-B,24,pc,1,Pak Andi,Mon;Thu;Tue,1;2;3;4;5;6
+Prak Basis Data IF23-D #12,IF23-D,22,pc;sql,2,Dr. Laila,Fri;Thu;Tue;Wed,1;2;6
+Prak AI IF23-D #13,IF23-D,22,pc;python;gpu,1,Dr. Sari,Fri;Mon;Tue,1;2;3
+Prak Basis Data IF23-D #14,IF23-D,20,pc;sql,2,Bu Maya,Fri;Mon;Thu,1;3;4
+Prak Data Mining EL23-A #15,EL23-A,16,pc;python,2,Pak Deni,Mon;Thu;Wed,1;2;4;6
+Prak Data Mining SI23-A #16,SI23-A,30,pc;python,1,Pak Andi,Fri;Mon;Thu,1;2;5
+Prak Data Mining EL23-A #17,EL23-A,22,pc;python,2,Dr. Hendra,Mon;Thu;Tue,1;2;3;4;5;6
+Prak Sistem Operasi IF23-D #18,IF23-D,16,pc;linux,2,Dr. Sari,Fri;Mon;Thu;Tue;Wed,1;2;5
+Prak Pemrograman IF23-D #19,IF23-D,28,pc,1,Pak Deni,Fri;Mon;Thu;Tue;Wed,1;2;3;5;6
+Prak Data Mining SI23-A #20,SI23-A,30,pc;python,1,Pak Budi,Mon;Thu;Wed,1;2;5
+Prak Multimedia IF23-C #21,IF23-C,26,pc;adobe,1,Pak Deni,Fri;Mon;Wed,1;2;3;4;5;6
+Prak Jaringan IF23-B #22,IF23-B,18,pc;switch,1,Bu Rina,Fri;Thu;Tue;Wed,2;3;4;6
+Prak Algoritma CH23-A #23,CH23-A,24,pc,1,Dr. Sari,Fri;Tue;Wed,1;2;3;4;5
+Prak Pemrograman IF23-C #24,IF23-C,16,pc,1,Pak Budi,Fri;Mon;Thu;Tue;Wed,1;3;4;5;6
+Prak Fisika Dasar SI23-B #25,SI23-B,28,oscilloscope,1,Bu Rina,Fri;Thu;Tue,2;3;4
+Prak Fisika Dasar SI23-A #26,SI23-A,20,oscilloscope,1,Pak Deni,Fri;Mon;Thu;Wed,1;2;3;4;5;6
+Prak Data Mining SI23-A #27,SI23-A,18,pc;python,2,Dr. Laila,Fri;Thu;Tue;Wed,1;2;3
+Prak Kimia Dasar IF23-A #28,IF23-A,18,labkit,2,Dr. Hendra,Fri;Mon;Thu;Wed,1;2;3;4;5;6
+Prak Multimedia SI23-B #29,SI23-B,28,pc;adobe,1,Pak Deni,Fri;Mon;Thu;Tue;Wed,2;3;4;5;6
+Prak Multimedia IF23-D #30,IF23-D,28,pc;adobe,1,Dr. Hendra,Fri;Mon;Thu;Tue;Wed,2;3;4;5;6
+Prak Embedded EL23-A #31,EL23-A,20,arduino;pc,2,Pak Deni,Fri;Mon;Thu;Wed,1;2;3;5;6
+Prak Sistem Operasi IF23-B #32,IF23-B,30,pc;linux,2,Dr. Hendra,Fri;Mon;Thu;Tue;Wed,1;2;3;4;5;6
+Prak Jaringan IF23-A #33,IF23-A,22,pc;switch,1,Pak Deni,Fri;Thu;Tue;Wed,1;2;3;4;5;6
+Prak Matlab EL23-A #34,EL23-A,24,pc;matlab,1,Pak Andi,Fri;Mon;Thu;Tue;Wed,1;2;3;4;5;6
+Prak Multimedia IF23-C #35,IF23-C,20,pc;adobe,1,Pak Andi,Fri;Mon;Thu;Tue,1;2;3;4;5;6
+Prak Data Mining IF23-A #36,IF23-A,28,pc;python,2,Bu Maya,Fri;Tue;Wed,1;2;3;4;5;6
+Prak Data Mining IF23-A #37,IF23-A,28,pc;python,2,Pak Budi,Fri;Mon;Thu;Tue;Wed,1;2;3;4;5;6
+Prak Embedded IF23-A #38,IF23-A,24,arduino;pc,2,Dr. Hendra,Fri;Thu;Tue;Wed,1;2;3;4;5;6
+Prak Matlab SI23-B #39,SI23-B,22,pc;matlab,1,Pak Deni,Fri;Mon;Thu;Tue;Wed,2;3;4;6
+Prak Pemrograman EL23-A #40,EL23-A,24,pc,1,Pak Budi,Fri;Mon;Thu,1;2;3;5;6
+Prak Data Mining IF23-B #41,IF23-B,22,pc;python,1,Pak Deni,Fri;Mon;Thu;Tue;Wed,1;2;3;4;5;6
+Prak Data Mining IF23-B #42,IF23-B,28,pc;python,2,Pak Budi,Fri;Mon;Thu;Tue;Wed,1;2;3;4;5;6
+Prak Basis Data IF23-D #43,IF23-D,30,pc;sql,2,Dr. Hendra,Fri;Mon;Thu;Tue,1;2;3;4;5;6
+Prak Multimedia IF23-D #44,IF23-D,18,pc;adobe,1,Pak Andi,Fri;Mon;Thu;Tue;Wed,1;2;3;4;5;6
+Prak Matlab SI23-A #45,SI23-A,26,pc;matlab,1,Bu Maya,Fri;Mon;Thu;Tue;Wed,1;2;3;4;5;6
+Prak AI IF23-C #46,IF23-C,22,pc;python;gpu,1,Pak Andi,Fri;Mon;Thu;Tue;Wed,1;2;3;6
+Prak Basis Data IF23-C #47,IF23-C,24,pc;sql,1,Dr. Sari,Fri;Thu;Wed,1;4;5;6
+Prak Kimia Dasar EL23-A #48,EL23-A,30,labkit,2,Bu Maya,Fri;Mon;Tue;Wed,1;4;5
+Prak Pemrograman IF23-C #49,IF23-C,20,pc,1,Dr. Laila,Mon;Tue;Wed,1;2;3;4;5;6
+Prak Embedded CH23-A #50,CH23-A,24,arduino;pc,2,Dr. Sari,Fri;Mon;Thu;Tue;Wed,2;5;6

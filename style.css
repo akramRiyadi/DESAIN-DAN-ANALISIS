@@ -1,0 +1,137 @@
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    background: #f7f9fc;
+    margin: 0;
+    padding: 30px;
+    color: #333;
+}
+
+h1 {
+    margin-bottom: 10px;
+}
+
+.container {
+    max-width: 1100px;
+    margin: auto;
+    background: #ffffff;
+    padding: 25px;
+    border-radius: 10px;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.08);
+}
+
+.success {
+    background: #e9f7ef;
+    border-left: 5px solid #2ecc71;
+    padding: 12px;
+    margin-bottom: 15px;
+}
+
+.error {
+    background: #fdecea;
+    border-left: 5px solid #e74c3c;
+    padding: 12px;
+    margin-bottom: 15px;
+}
+
+.actions {
+    margin: 15px 0;
+}
+
+.actions a {
+    text-decoration: none;
+    margin-right: 10px;
+}
+
+button {
+    padding: 10px 16px;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+    font-size: 14px;
+}
+
+.btn-csv {
+    background: #3498db;
+    color: white;
+}
+
+.btn-excel {
+    background: #27ae60;
+    color: white;
+}
+
+.btn-refresh {
+    background: #95a5a6;
+    color: white;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 15px;
+}
+
+th, td {
+    padding: 10px;
+    border: 1px solid #ddd;
+    text-align: center;
+}
+
+th {
+    background: #f0f2f5;
+    font-weight: bold;
+}
+
+tr:nth-child(even) {
+    background: #fafafa;
+}
+
+footer {
+    margin-top: 20px;
+    font-size: 13px;
+    color: #777;
+    text-align: right;
+}
+/* ====== ROW STATUS COLORS ====== */
+.row-valid {
+  background: #e9f7ef; /* hijau muda */
+}
+
+.row-conflict {
+  background: #fdecea; /* merah muda */
+}
+
+/* biar baris tetap kebaca */
+.row-valid td, .row-conflict td {
+  border-color: #ddd;
+}
+
+/* ====== STATUS BADGE ====== */
+.badge {
+  display: inline-block;
+  padding: 6px 10px;
+  border-radius: 999px;
+  font-size: 12px;
+  font-weight: 700;
+  letter-spacing: 0.2px;
+}
+
+.badge-valid {
+  background: #2ecc71;
+  color: #fff;
+}
+
+.badge-conflict {
+  background: #e74c3c;
+  color: #fff;
+}
+
+/* ====== ALASAN KONFLIK ====== */
+.reason {
+  text-align: left;
+  max-width: 360px;
+  white-space: normal;
+  word-break: break-word;
+  font-size: 13px;
+  color: #333;
+}

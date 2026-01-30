@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <title>Optimasi Penjadwalan Lab (Backtracking)</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+
+<body>
+  <div class="container">
+    <h1>Hasil Optimasi Penjadwalan Lab</h1>
+    <p><b>Metode:</b> Algoritma Backtracking</p>
+
+
+
+    <table>
+      <thead>
+        <tr>
+          <th>No</th>
+          <th>Sesi</th>
+          <th>Kelas</th>
+          <th>Dosen</th>
+          <th>Ruangan</th>
+          <th>Hari</th>
+          <th>Slot</th>
+          <th>Status</th>
+          <th>Alasan Konflik</th>
+        </tr>
+      </thead>
+
+      <tbody>
+        {% for s in schedule %}
+        <tr class="{% if s.status == 'VALID' %}row-valid{% else %}row-conflict{% endif %}">
+          <td>{{ loop.index }}</td>
+          <td>{{ s.session }}</td>
+          <td>{{ s.group }}</td>
+          <td>{{ s.teacher }}</td>
+          <td>{{ s.room }}</td>
+          <td>{{ s.day }}</td>
+          <td>{{ s.slot }}</td>
+          <td>
+            {% if s.status == 'VALID' %}
+              <span class="badge badge-valid">VALID</span>
+            {% else %}
+              <span class="badge badge-conflict">TABRAKAN</span>
+            {% endif %}
+          </td>
+          <td class="reason">{{ s.conflict_reason }}</td>
+        </tr>
+        {% endfor %}
+      </tbody>
+    </table>
+
+    <footer>
+      Sistem Penjadwalan Laboratorium – Backtracking Algorithm
+    </footer>
+  </div>
+</body>
+</html>
